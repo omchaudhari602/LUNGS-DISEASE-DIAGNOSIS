@@ -1,0 +1,6 @@
+bentoml==1.4.30
+joblib==1.4.2
+pip-chill==1.0.3
+torchvision==0.17.1
+tqdm==4.67.1
+wincertstore==0.2.1
